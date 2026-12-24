@@ -1,0 +1,17 @@
+{
+  "name": "saas-checkup",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Pins the website checker that saas-checkup runs",
+  "license": "MIT",
+  "engines": {
+    "node": ">=24"
+  },
+  "dependencies": {
+    "@mdn/mdn-http-observatory": "1.7.2"
+  },
+  "allowScripts": {
+    "@mdn/mdn-http-observatory@1.7.2": true,
+    "node_extra_ca_certs_mozilla_bundle@1.0.7": true
+  }
+}
